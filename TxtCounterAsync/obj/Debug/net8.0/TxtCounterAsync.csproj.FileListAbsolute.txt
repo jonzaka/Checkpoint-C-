@@ -1,0 +1,14 @@
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\bin\Debug\net8.0\TxtCounterAsync.exe
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\bin\Debug\net8.0\TxtCounterAsync.deps.json
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\bin\Debug\net8.0\TxtCounterAsync.runtimeconfig.json
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\bin\Debug\net8.0\TxtCounterAsync.dll
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\bin\Debug\net8.0\TxtCounterAsync.pdb
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.AssemblyInfo.cs
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.dll
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\refint\TxtCounterAsync.dll
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.pdb
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\TxtCounterAsync.genruntimeconfig.cache
+C:\Users\labsfiap\Desktop\a\TxtCounterAsync\obj\Debug\net8.0\ref\TxtCounterAsync.dll
